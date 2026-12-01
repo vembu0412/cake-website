@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sales | Sweet Moments</title>
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #601111;
+    }
+
+    /* Navigation bar */
+    .navbar {
+      width: 100%;
+      min-height: 72px;
+      padding: 0 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      background-color: #e7b17f;
+    }
+
+    .logo {
+      color: #601111;
+      font-size: 24px;
+      font-weight: bold;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #601111;
+      text-decoration: none;
+      font-size: 15px;
+    }
+
+    .nav-links a:hover {
+      color: #c88674;
+    }
+
+    .nav-button,
+    .shop-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 11px 20px;
+      border: 0;
+      border-radius: 24px;
+      background-color: #e88b32;
+      color: white;
+      font-size: 15px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    /* Hero section */
+    .parent {
+      position: relative;
+      min-height: 600px;
+      padding: 70px 6%;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(35, 17, 12, 0.67), rgba(35, 17, 12, 0.08)),
+        url("assets/images/c1.jpg") center / cover no-repeat;
+    }
+
+    .contents {
+      max-width: 560px;
+      color: white;
+    }
+
+    .bake {
+      margin: 0 0 18px;
+      text-align: left;
+      font-size: 18px;
+    }
+
+    .bake i {
+      margin: 0 8px;
+    }
+
+    .contents h1 {
+      margin: 0 0 18px;
+      font-size: clamp(42px, 6vw, 68px);
+      line-height: 1.08;
+    }
+
+    .contents h2 {
+      margin: 0 0 28px;
+      font-size: 18px;
+      font-weight: normal;
+      line-height: 1.6;
+    }
+
+    .offer {
+      position: absolute;
+      top: 36px;
+      right: 6%;
+      width: 160px;
+      height: 160px;
+      padding: 24px 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #c88674;
+      border-radius: 50%;
+      background-color: bisque;
+      text-align: center;
+    }
+
+    .offer p {
+      margin: 7px 0 0;
+      font-size: 14px;
+    }
+
+    .offer .heart {
+      margin: 0 0 5px;
+      font-size: 22px;
+    }
+
+    .features {
+      position: absolute;
+      right: 6%;
+      bottom: 35px;
+      width: 220px;
+      padding: 18px 22px;
+      border: 1px solid #8d5a4b;
+      border-radius: 20px;
+      background-color: beige;
+    }
+
+    .features h3 {
+      margin: 0 0 12px;
+      text-align: center;
+      font-size: 17px;
+    }
+
+    .features h3 i {
+      display: block;
+      margin-bottom: 7px;
+      font-size: 22px;
+    }
+
+    .features ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .features li {
+      margin: 9px 0;
+    }
+
+    .features li i {
+      margin-right: 8px;
+    }
+
+    @media (max-width: 700px) {
+      .navbar {
+        padding: 16px 5%;
+        flex-wrap: wrap;
+      }
+
+      .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+        flex-wrap: wrap;
+      }
+
+      .nav-button {
+        padding: 9px 14px;
+      }
+
+      .parent {
+        min-height: 720px;
+        padding: 55px 6%;
+        align-items: flex-start;
+      }
+
+      .contents {
+        padding-top: 150px;
+      }
+
+      .offer {
+        top: 20px;
+        right: 6%;
+        width: 135px;
+        height: 135px;
+        padding: 16px 10px;
+      }
+
+      .features {
+        right: 6%;
+        bottom: 20px;
+        width: 190px;
+        padding: 14px 18px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .logo {
+        font-size: 20px;
+      }
+
+      .nav-links {
+        gap: 12px;
+      }
+
+      .nav-links a {
+        font-size: 14px;
+      }
+
+      .features {
+        right: 5%;
+        width: 170px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar" >
+    <a class="logo" href="#"> <i class="fa-solid fa-bread-slice"></i> Brownie Studio</a>
+
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Our Cakes</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <a class="nav-button" href="#">
+      <i class="fa-solid fa-cart-shopping"></i> Order Now
+    </a>
+  </nav>
+
+  <main class="parent">
+    <section class="contents">
+      <p class="bake">
+        <i class="fa-solid fa-grip-lines"></i>
+        <i>Freshly Baked</i>
+        <i class="fa-solid fa-grip-lines"></i>
+      </p>
+
+      <h1>Sweet Moments<br>Everyday</h1>
+
+      <h2>
+        From classic treats to special creations,<br>
+        we bake happiness into every bite.
+      </h2>
+
+      <a class="shop-button" href="#">
+        <i class="fa-solid fa-cart-shopping"></i> Shop Now
+      </a>
+    </section>
+
+    <aside class="offer">
+      <div class="heart"><i class="fa-solid fa-heart"></i></div>
+      <strong>Special Offer</strong>
+      <p>Get 20% OFF on Cakes</p>
+    </aside>
+
+    <aside class="features">
+      <h3>
+        <i class="fa-solid fa-cake-candles"></i>
+        Our Specialities
+      </h3>
+      <ul>
+        <li><i class="fa-solid fa-check"></i> Cakes</li>
+        <li><i class="fa-solid fa-check"></i> Cupcakes</li>
+        <li><i class="fa-solid fa-check"></i> Cookies</li>
+        <li><i class="fa-solid fa-check"></i> Pastries</li>
+      </ul>
+    </aside>
+  </main>
+</body>
+</html>
